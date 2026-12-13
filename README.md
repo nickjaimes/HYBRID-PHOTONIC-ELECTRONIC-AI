@@ -745,3 +745,14 @@ Read Docs •
 Report Issues
 
 </div>
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `1. INTRODUCTION`
+2. `2. COMPREHENSIVE DEEP DIVE`
+3. `3. TECHNICAL ARCHITECTURE AND IMPLEMENTATION`
+4. `4. TECHNICAL SPECIFICATIONS`
+5. `5. TECHNICAL IMPLEMENTATION`
+6. `6. WHITEPAPER`
